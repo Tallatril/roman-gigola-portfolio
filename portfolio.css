@@ -290,7 +290,6 @@ body { font-variant-numeric: lining-nums; }
 .folio-copy a,.launch-links a,.job-case{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#999}
 .folio-copy a:hover,.launch-links a:hover,.job-case:hover{text-decoration-color:currentColor}
 .about-photo{border-radius:3px}
-.about-photo img,.folio-intro .hero-portrait img{filter:grayscale(1) contrast(1.05)}
 .job-case{display:inline-block;margin-top:12px;font-size:15px}
 .section-label h2{font-size:21px}
 .project-grid.featured{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 28px}
