@@ -1,6 +1,6 @@
 # Роман Гигола — дизайнерское портфолио
 
-[Открыть портфолио](https://tallatril.github.io/roman-gigola-portfolio/) · [Резюме](assets/roman-gigola-cv.pdf) · [Telegram](https://t.me/gigolaroman)
+[Открыть портфолио](https://tallatril.github.io/) · [Резюме](assets/roman-gigola-cv.pdf) · [Telegram](https://t.me/gigolaroman)
 
 Адаптивное портфолио на русском языке для GitHub Pages: 15 страниц и перенаправление со старой галереи, CSS и небольшой JavaScript для просмотра макетов и фильтрации работ. Сборщик не нужен. Шрифт Manrope хранится локально, лицензия OFL включена.
 

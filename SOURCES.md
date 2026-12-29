@@ -25,3 +25,7 @@ The portrait was generated with image_gen using Roman's own photographs and publ
 - GeekBrains, Fullstack Design, 2021: https://gb.ru/certificates/1385028?ae1b75a9e9871e07d05063cf5bc82150# . Course title and completion are from Roman's existing resume/profile; two-year duration was supplied in the resume chat.
 - Three designers progressing from Junior to Middle in six months and Web Design Awards finalist in two consecutive years are from Roman's supplied resume. No unsupported award years or ranking have been added.
 - MFUA bachelor's study since 2025 is ongoing, according to Roman's clarification in the resume chat.
+
+## Добро.рф · запуск
+
+Рекламный ролик команды Добро.рф и Альфа-Банка. Снимки банкомата от команды проекта, 3 декабря 2026 года. Демонстрация куба на форуме #МЫВМЕСТЕ — фрагмент видео о запуске от 9 декабря. Суммы и число платежей приведены по отчёту платформы на 7 декабря 2026 года.

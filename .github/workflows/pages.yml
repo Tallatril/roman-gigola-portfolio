@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site/assets/fonts
           cp ./*.html portfolio.css site.js .nojekyll _site/
-          cp assets/*.webp assets/roman-gigola-cv.pdf _site/assets/
+          cp assets/*.webp assets/*.jpg assets/*.mp4 assets/*.vtt assets/roman-gigola-cv.pdf assets/roman-gigola-cv-en.pdf _site/assets/
           cp assets/favicon.svg _site/assets/
           cp assets/fonts/*.woff2 assets/fonts/fonts.css assets/fonts/OFL.txt _site/assets/fonts/
       - name: Upload site
